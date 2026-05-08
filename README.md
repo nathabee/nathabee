@@ -1,4 +1,14 @@
-## Hi there 👋
+# Nathabee 🐝
+
+Full-stack developer building PrinterHub and other system-oriented projects.
+
+## About me
+- Java, backend, APIs, runtime architecture
+- 3D printer orchestration and monitoring
+- DevOps-minded development and deployment
+
+## Current project
+PrinterHub: local farm runtime for monitoring and controlling 3D printers.
 
 <!--
 **nathabee/nathabee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
